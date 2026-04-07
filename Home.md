@@ -1,0 +1,1 @@
+Welcome to the ARQUITECTURA-INICIAL-DEL-PROYECTO wiki!
