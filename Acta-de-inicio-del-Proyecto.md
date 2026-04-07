@@ -182,7 +182,7 @@ REST API, Contenedores, Docker, Docker Compose, Documentación, Swagger, Otros, 
 
 ---
 
-# 5. Conclusión 
+# 5. CONCLUSIÓN 
 El proyecto Viva Eventos propone una solución moderna basada en microservicios para 
 resolver problemas reales del mercado de eventos. A través de una arquitectura escalable, 
 integración con servicios externos y manejo eficiente de alta concurrencia, el sistema 
