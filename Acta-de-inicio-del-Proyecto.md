@@ -1,4 +1,4 @@
-# 1. Propósito del proyecto 
+# 1. PROPÓSITO DEL PROYECTO 
 Desarrollar un backend basado en microservicios que permita gestionar eventos, venta de 
 boletas digitales, validación de acceso mediante QR, integración con pasarelas de pago y 
 notificaciones, garantizando escalabilidad, disponibilidad y trazabilidad. 
