@@ -120,4 +120,65 @@ Si trabaja 5 horas/día:
 **Resultado:** 
 Duración estimada: 1 semana
 
-(Se debe de tener en cuenta que no sera la unica actividad en prioridad debido a cuestiones personales, estudio, trabajos, etc. Por lo mismo, este resultado se debe de dividir en 2 para obtener un resultado más acorde a la realidad)
+> (Se debe de tener en cuenta que no sera la unica actividad en prioridad debido a cuestiones personales, estudio, trabajos, etc. Por lo mismo, este resultado se debe de dividir en 2 para obtener un resultado más acorde a la realidad)
+
+---
+
+## 7. Cronograma del Proyecto
+
+| Actividad Duración | (días) |
+| ------------------ | ------ |
+| Setup inicial | 1 |
+| Desarrollo base | 2 |
+| Seguridad | 2 |
+| Dockerización | 1 |
+| Pruebas | 1 |
+| Documentación | 1 |
+
+**Total:**
+7 días
+
+---
+
+## 8. Comparación de Técnicas
+
+| Técnica | Resultado |
+| ------- | --------- |
+| Análoga | 50 horas |
+| Bottom-Up | 60 horas |
+| Ágil | 62 horas |
+| COCOMO | 832 horas |
+
+**Análisis:**
+
+Las técnicas análoga, ágil y bottom-up son consistentes entre sí.
+COCOMO sobreestima debido al tamaño pequeño del proyecto.
+La estimación más confiable es la combinación de:
+
+- Bottom-Up
+- Planning Poker
+
+---
+
+## 9. Estimación Final
+
+**Se define como estimación oficial del equipo:**
+
+60 horas de trabajo total
+
+1 semana de duración con 2 desarrolladores
+
+---
+
+## Conclusión
+
+El proceso de estimación permitió identificar de forma clara el esfuerzo requerido para el
+desarrollo del micro servicios de Viva Eventos.
+
+**Se concluye que:**
+
+- El proyecto es de complejidad media.
+- Las técnicas ágiles y detalladas ofrecen resultados más realistas.
+- La planificación inicial permite reducir riesgos en etapas posteriores.
+- Este informe servirá como base para la gestión del cronograma y análisis de riesgos en el
+proyecto.
