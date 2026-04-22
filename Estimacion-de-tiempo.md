@@ -6,7 +6,7 @@ El equipo de desarrollo está conformado por 2 personas, se aplicaron diversas t
 estimación con el fin de obtener una visión más precisa del esfuerzo requerido y facilitar la
 planificación del proyecto.
 
-## 1. Catálogo de Actividades
+# 1. Catálogo de Actividades
 
 A partir de los requisitos definidos, se identificaron las siguientes actividades:
 
@@ -27,7 +27,7 @@ A partir de los requisitos definidos, se identificaron las siguientes actividade
 
 ---
 
-## 2. Estimación por Técnica Análoga
+# 2. Estimación por Técnica Análoga
 
 Basada en experiencias previas con proyectos similares:
 Microservicio simple con autenticación: 40 - 60 horas
@@ -35,7 +35,7 @@ Se toma un promedio de: 50 horas
 
 ---
 
-## 3. Estimación Ascendente (Bottom-Up)
+# 3. Estimación Ascendente (Bottom-Up)
 
 Estimación detallada por actividad:
 
@@ -57,7 +57,7 @@ Estimación detallada por actividad:
 
 ---
 
-## 4. Estimación Ágil (Planning Poker)
+# 4. Estimación Ágil (Planning Poker)
 
 Se asignaron puntos de historia (escala Fibonacci):
 
@@ -79,7 +79,7 @@ Se asignaron puntos de historia (escala Fibonacci):
 
 ---
 
-## 5. Estimación con COCOMO Básico
+# 5. Estimación con COCOMO Básico
 
 **Supuestos:**
 Tamaño del proyecto: 2 KLOC
@@ -100,7 +100,7 @@ Esfuerzo ≈ 5.2 persona-mes
 
 ---
 
-## 6. Cálculo de Duración
+# 6. Cálculo de Duración
 
 **Datos:**
 
@@ -122,7 +122,7 @@ Duración estimada: 1 semana
 
 ---
 
-## 7. Cronograma del Proyecto
+# 7. Cronograma del Proyecto
 
 | Actividad Duración | (días) |
 | ------------------ | ------ |
@@ -138,7 +138,7 @@ Duración estimada: 1 semana
 
 ---
 
-## 8. Comparación de Técnicas
+# 8. Comparación de Técnicas
 
 | Técnica | Resultado |
 | ------- | --------- |
@@ -158,7 +158,7 @@ La estimación más confiable es la combinación de:
 
 ---
 
-## 9. Estimación Final
+# 9. Estimación Final
 
 **Se define como estimación oficial del equipo:**
 
@@ -168,7 +168,7 @@ La estimación más confiable es la combinación de:
 
 ---
 
-## Conclusión
+# Conclusión
 
 El proceso de estimación permitió identificar de forma clara el esfuerzo requerido para el
 desarrollo del micro servicios de Viva Eventos.
