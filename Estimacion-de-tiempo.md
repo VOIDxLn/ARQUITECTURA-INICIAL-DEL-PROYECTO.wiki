@@ -1,5 +1,3 @@
-# Estimacion de tiempo
-
 El presente informe tiene como objetivo estimar el esfuerzo y tiempo necesario para el
 desarrollo del sistema Viva Eventos, el cual forma parte de una arquitectura basada en
 microservicios.
