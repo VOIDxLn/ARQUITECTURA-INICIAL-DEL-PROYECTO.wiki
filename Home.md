@@ -5,3 +5,9 @@ Desarrollo 3
 
 - Auth-service: https://github.com/VOIDxLn/auth-service
 - Eventos-service: https://github.com/dagu3193/api-eventos
+
+---
+
+### Organizacion de sprints en Jira:
+
+- https://vivaeventosproyecto.atlassian.net/jira/software/projects/SCRUM/boards/1?atlOrigin=eyJpIjoiNjNmZTg0YTgzZDZiNGU1MWJhNGNhM2M1ZDEwODM5NDAiLCJwIjoiaiJ9
