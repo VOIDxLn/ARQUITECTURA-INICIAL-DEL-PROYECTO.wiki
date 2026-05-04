@@ -6,5 +6,5 @@ Aquí encontraras el link al repositorio del microservicio de creacion y reserva
 
 ### Link al respositorio del microservicio:
 
-https://github.com/VOIDxLn/auth-service
+https://github.com/dagu3193/api-eventos
 
