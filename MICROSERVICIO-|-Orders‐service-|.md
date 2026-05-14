@@ -1,6 +1,6 @@
 # Microservicio Events-Service
 
-Aquí encontraras el link al repositorio del microservicio de creacion y reservacion de eventos events-service, cada microservicio se encontrara alojado de forma independiente en su respectivo repositorio.
+Aquí encontraras el link al repositorio del microservicio de creacion de orden y reserva de tickets Order-service, cada microservicio se encontrara alojado de forma independiente en su respectivo repositorio.
 
 ---
 
