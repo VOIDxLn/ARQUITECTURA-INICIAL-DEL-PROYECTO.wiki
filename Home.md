@@ -7,6 +7,7 @@ Desarrollo 3
 - Eventos-service: https://github.com/dagu3193/api-eventos
 - Orders-service: https://github.com/VOIDxLn/Order-services/tree/main
 - Pay-service: https://github.com/VOIDxLn/Pay-Service
+- Tickets-service: https://github.com/VOIDxLn/ticket-service
 
 ---
 
