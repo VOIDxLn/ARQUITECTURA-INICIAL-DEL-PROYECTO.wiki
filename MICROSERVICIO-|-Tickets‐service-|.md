@@ -5,4 +5,4 @@ Aquí encontraras el link al repositorio del microservicio de Validacion de Tick
 ---
 
 Link al respositorio del microservicio:
-https://github.com/dagu3193/api-eventos
+https://github.com/VOIDxLn/ticket-service
