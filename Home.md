@@ -9,6 +9,7 @@ Desarrollo 3
 - Pay-service: https://github.com/dagu3193/microservicio-pago-asincronico
 - Tickets-service: https://github.com/VOIDxLn/ticket-service
 - Analitic/statistics-service: https://github.com/dagu3193/microservico-analitica
+- Notifications-service: https://github.com/VOIDxLn/Notification-service
 
 ---
 
