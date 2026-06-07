@@ -10,6 +10,7 @@ Desarrollo 3
 - Tickets-service: https://github.com/VOIDxLn/ticket-service
 - Analitic/statistics-service: https://github.com/dagu3193/microservico-analitica
 - Notifications-service: https://github.com/VOIDxLn/Notification-service
+- Auditoria-service: https://github.com/[dagu3193/microservicio-de-auditoria](https://github.com/dagu3193/microservicio-de-auditoria)
 
 ---
 
